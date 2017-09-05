@@ -8,3 +8,5 @@ by Professor Bill McCarthy of Michigan State University. Here's his [large colle
 Here's a paper about how [REA applies to supply chains](http://www.jeffsutherland.org/oopsla2000/mccarthy/mccarthy.htm).
 
 Here are a [flock of slide decks about the NRP software](https://speakerdeck.com/mikorizal) that was forked for LearnDeep. And another deck about [the logical data model](https://docs.google.com/presentation/d/1cMDVLAfV6JLBZA-0kHmKcAWfsm68AL6mPQMvrVKGyVA/edit?usp=sharing).
+
+The API uses the [Value Flows](https://www.valueflo.ws/) vocabulary, which is also based on REA.
