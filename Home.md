@@ -1,3 +1,3 @@
-LogicalDocumentation
+Logical Documentation
 
-TechnicalDocumentation
+Technical Documentation
