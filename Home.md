@@ -1,3 +1,3 @@
-Logical Documentation
+[Logical Documentation](https://github.com/LearnDeepMilwaukee/overview/wiki/Logical-Documentation)
 
 Technical Documentation
